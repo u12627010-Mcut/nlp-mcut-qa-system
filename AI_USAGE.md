@@ -103,6 +103,20 @@
 - **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：測試1-B輸出、看跑完新的clean檔案
 - **下次我會怎麼做**：我覺得我做的還行
 ---
+# Week 12｜切塊策略與向量索引
+
+- **我請 AI 幫忙做什麼**：任務除錯
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+   def hit_at_k(rank_list, k):
+      return np.mean([rank <= k for rank in rank_list])
+   def topk_chars(chunks, emb, query, k):
+      return sum(len(chunks[i]["embed_text"]) for i in search(emb, query, k))
+  ```
+- **AI 的答案第一次就能用嗎？** [x] 能　[ ] 不能，我改了 ___
+- **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：測試
+- **下次我會怎麼做**：縮短文章、輸出
+---
 <!--
 ## 之後每週請複製這個區塊
 
