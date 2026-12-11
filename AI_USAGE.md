@@ -128,6 +128,20 @@
 - **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：
 - **下次我會怎麼做**：
 ---
+
+# Week 14｜檢索增強生成：完成問答系統
+
+- **我請 AI 幫忙做什麼**：任務2-B TOOD
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+    contexts = retrieve(question, k)   # TODO 3a：用 retrieve 找前 k 名條文
+    result = ask_llm(build_prompt(question, contexts), SYSTEM_PROMPT)   # TODO 3b：用 build_prompt 組合提示，連同 SYSTEM_PROMPT 交給 ask_llm
+   AssertionError: ask_llm 的第二個參數要傳 SYSTEM_PROMPT（老師寫好的規則）
+  ```
+- **AI 的答案第一次就能用嗎？** [ ] 能　[x] 不能，我改了 result的TOOD
+- **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：測試
+- **下次我會怎麼做**：前後因果要再給清楚一些
+---
 <!--
 ## 之後每週請複製這個區塊
 
